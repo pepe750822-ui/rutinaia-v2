@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "RutinaIA",
+    "slug": "rutinaia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a0f"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rutinaia.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "RutinaIA usa la cámara para escanear tus comidas y estimar calorías con IA.",
+        "NSPhotoLibraryUsageDescription": "Permite seleccionar fotos de progreso y tu foto de perfil."
+      }
+    },
+    "android": {
+      "package": "com.rutinaia.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#0a0a0f"
+      },
+      "permissions": ["CAMERA"]
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-apple-authentication",
+      ["expo-camera", { "cameraPermission": "RutinaIA usa la cámara para escanear tus comidas." }],
+      ["expo-image-picker", { "photosPermission": "Permite seleccionar fotos de progreso y tu foto de perfil." }]
+    ],
+    "scheme": "rutinaia",
+    "extra": {
+      "supabase": {
+        "url": "EXPO_PUBLIC_SUPABASE_URL",
+        "anonKey": "EXPO_PUBLIC_SUPABASE_ANON_KEY"
+      }
+    }
+  }
+}
